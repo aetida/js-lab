@@ -1,0 +1,20 @@
+{
+  "name": "lab3",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "scripts": {
+    "build": "tsc",
+    "lab3-task2": "tsx src/lab3/task2-sort.ts",
+    "lab3-task3": "tsx src/lab3/task3-binary-search.ts",
+    "lab3-task4": "tsx src/lab3/task4-brackets.ts"
+  },
+  "devDependencies": {
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2"
+  }
+}
