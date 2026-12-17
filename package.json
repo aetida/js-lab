@@ -14,7 +14,8 @@
     "lab3-task4": "tsx src/lab3/task4-brackets.ts",
     "lab4": "tsx src/lab4/index.ts",
     "lab5": "tsx src/lab5/index.ts",
-    "lab6": "tsx src/lab6/index.ts"
+    "lab6": "tsx src/lab6/index.ts",
+    "lab7": "tsx src/lab7/index.ts"
   },
   "devDependencies": {
     "tsx": "^4.23.15",
