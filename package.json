@@ -12,7 +12,8 @@
     "lab3-task2": "tsx src/lab3/task2-sort.ts",
     "lab3-task3": "tsx src/lab3/task3-binary-search.ts",
     "lab3-task4": "tsx src/lab3/task4-brackets.ts",
-    "lab4": "tsx src/lab4/index.ts"
+    "lab4": "tsx src/lab4/index.ts",
+    "lab5": "tsx src/lab5/index.ts"
   },
   "devDependencies": {
     "tsx": "^4.23.15",
